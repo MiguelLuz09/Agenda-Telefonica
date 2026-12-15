@@ -1,0 +1,7 @@
+*.class
+
+contatos.txt
+
+*.tmp
+
+.vscode/
